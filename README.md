@@ -1,2 +1,2 @@
 # fisica-para-iniciantes
-Física
+Aprenda física sem dificuldades!
